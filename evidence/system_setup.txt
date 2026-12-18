@@ -1,0 +1,409 @@
+========== SECURELAB SYSTEM BASELINE ==========
+Date and time:
+Wed Nov 18 06:59:45 PM IST 2026
+
+========== USER INFORMATION ==========
+mahesh
+uid=1000(mahesh) gid=1000(mahesh) groups=1000(mahesh),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),111(lpadmin),114(lxd)
+
+========== OPERATING SYSTEM ==========
+Linux mahesh-ASUS-TUF-Gaming-F16-FX607VJR-FX607VJR 7.0.0-30-generic #30-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul 31 18:22:54 UTC 2026 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+
+========== MEMORY ==========
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi       2.5Gi       9.7Gi        49Mi       2.7Gi        12Gi
+Swap:          4.0Gi          0B       4.0Gi
+
+========== DISK SPACE ==========
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p8   59G   11G   46G  19% /
+
+========== DEVELOPMENT TOOLS ==========
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+GNU Make 4.4.1
+Built for x86_64-pc-linux-gnu
+Copyright (C) 1988-2023 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+GNU gdb (Ubuntu 17.1-2ubuntu1) 17.1
+Copyright (C) 2025 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+strace -- version 6.19
+Copyright (c) 1991-2026 The strace developers <https://strace.io>.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Optional features enabled: stack-trace=libunwind stack-demangle m32-mpers mx32-mpers
+
+========== APPARMOR STATUS ==========
+apparmor module is loaded.
+239 profiles are loaded.
+161 profiles are in enforce mode.
+   /snap/snapd/27710/usr/lib/snapd/snap-confine
+   /usr/bin/man
+   /usr/bin/papers
+   /usr/bin/papers-previewer
+   /usr/bin/papers-previewer//sanitized_helper
+   /usr/bin/papers-thumbnailer
+   /usr/bin/papers//bwrap_trans
+   /usr/bin/papers//glycin
+   /usr/bin/papers//sanitized_helper
+   /usr/bin/papers//snap_browsers
+   /usr/bin/papers//snap_browsers//getent
+   /usr/bin/papers//snap_browsers//systemctl
+   /usr/bin/wsdd
+   /usr/lib/cups/backend/cups-pdf
+   /usr/lib/snapd/snap-confine
+   /usr/libexec/geoclue
+   /usr/sbin/chronyd
+   /usr/sbin/cups-browsed
+   /usr/sbin/cupsd
+   /usr/sbin/cupsd//third_party
+   :glycin:bwrap
+   :glycin:loaders
+   alsamixer
+   babeld
+   bfdd
+   bgpd
+   bwrap
+   dig
+   dnstracer
+   eigrpd
+   fabricd
+   fusermount3
+   gs
+   hostname
+   hwctl
+   hwctl//kmod
+   iotop-c
+   ipa_verify
+   irssi
+   isisd
+   john
+   ldpd
+   linux-boot-prober
+   locale
+   locale//compressor
+   lsb_release
+   lsblk
+   lsusb
+   man_filter
+   man_groff
+   mbsync
+   mosquitto
+   nc.openbsd
+   nhrpd
+   notify-send
+   nslookup
+   nvidia_modprobe
+   nvidia_modprobe//kmod
+   os-prober
+   ospf6d
+   ospfd
+   pathd
+   pbrd
+   pim6d
+   pimd
+   plasmashell
+   plasmashell//QtWebEngineProcess
+   proftpd
+   qpdf
+   ripd
+   ripngd
+   rsyslogd
+   sbuild
+   sbuild-abort
+   sbuild-adduser
+   sbuild-apt
+   sbuild-checkpackages
+   sbuild-clean
+   sbuild-createchroot
+   sbuild-destroychroot
+   sbuild-distupgrade
+   sbuild-hold
+   sbuild-shell
+   sbuild-unhold
+   sbuild-update
+   sbuild-upgrade
+   snap-update-ns.desktop-security-center
+   snap-update-ns.firefox
+   snap-update-ns.firmware-updater
+   snap-update-ns.hwctl
+   snap-update-ns.mesa-2404
+   snap-update-ns.prompting-client
+   snap-update-ns.snap-store
+   snap-update-ns.snapd-desktop-integration
+   snap.desktop-security-center.desktop-security-center
+   snap.desktop-security-center.hook.configure
+   snap.firefox.firefox
+   snap.firefox.geckodriver
+   snap.firefox.hook.configure
+   snap.firefox.hook.disconnect-plug-host-hunspell
+   snap.firefox.hook.install
+   snap.firefox.hook.post-refresh
+   snap.firmware-updater.firmware-notifier
+   snap.firmware-updater.firmware-updater
+   snap.firmware-updater.firmware-updater-app
+   snap.firmware-updater.hook.configure
+   snap.hwctl.hook.configure
+   snap.hwctl.hwctl
+   snap.hwctl.hwctl-daemon
+   snap.mesa-2404.component-monitor
+   snap.mesa-2404.hook.connect-plug-kernel-gpu-2404
+   snap.mesa-2404.hook.disconnect-plug-kernel-gpu-2404
+   snap.mesa-2404.hook.install
+   snap.mesa-2404.hook.post-refresh
+   snap.prompting-client.daemon
+   snap.prompting-client.echo
+   snap.prompting-client.hook.configure
+   snap.prompting-client.logging-level
+   snap.prompting-client.scripted
+   snap.snap-store.hook.configure
+   snap.snap-store.packagekit-session-installer
+   snap.snap-store.show-updates
+   snap.snap-store.snap-store
+   snap.snapd-desktop-integration.hook.configure
+   snap.snapd-desktop-integration.snapd-desktop-integration
+   ssh-keyscan
+   staticd
+   systemd-detect-virt
+   tcpdump
+   tinyproxy
+   tnftp
+   tnftp//cmds
+   tnftp//dash
+   tnftp//dash//more
+   transmission-cli
+   transmission-daemon
+   transmission-gtk
+   transmission-qt
+   tshark
+   tshark//dumpcap
+   ubuntu_pro_apt_news
+   ubuntu_pro_esm_cache
+   ubuntu_pro_esm_cache//apt_methods
+   ubuntu_pro_esm_cache//apt_methods_gpgv
+   ubuntu_pro_esm_cache//cloud_id
+   ubuntu_pro_esm_cache//dpkg
+   ubuntu_pro_esm_cache//ps
+   ubuntu_pro_esm_cache//ubuntu_distro_info
+   ubuntu_pro_esm_cache_systemctl
+   ubuntu_pro_esm_cache_systemd_detect_virt
+   unix-chkpwd
+   unpriv_bwrap
+   unprivileged_userns
+   vrrpd
+   wg
+   wg-quick
+   wg-quick//ip
+   wg-quick//nft
+   wg-quick//sysctl
+   who
+   znc
+3 profiles are in complain mode.
+   /usr/sbin/sssd
+   Xorg
+   Xorg_wrap
+0 profiles are in prompt mode.
+0 profiles are in kill mode.
+75 profiles are in unconfined mode.
+   1password
+   Discord
+   MongoDB Compass
+   QtWebEngineProcess
+   balena-etcher
+   brave
+   buildah
+   cam
+   ch-checkns
+   ch-run
+   chrome
+   chromium
+   crun
+   desktop-icons-ng
+   devhelp
+   element-desktop
+   epiphany
+   evolution
+   firefox
+   flatpak
+   foliate
+   geary
+   github-desktop
+   goldendict
+   kchmviewer
+   keybase
+   lc-compliance
+   libcamerify
+   linux-sandbox
+   loupe
+   lxc-attach
+   lxc-create
+   lxc-destroy
+   lxc-execute
+   lxc-stop
+   lxc-unshare
+   lxc-usernsexec
+   mmdebstrap
+   msedge
+   notepadqq
+   obsidian
+   opam
+   opera
+   pageedit
+   podman
+   polypane
+   privacybrowser
+   qcam
+   qmapshack
+   qutebrowser
+   rootlesskit
+   rpm
+   rssguard
+   runc
+   scide
+   signal-desktop
+   slack
+   slirp4netns
+   steam
+   stress-ng
+   surfshark
+   systemd-coredump
+   thunderbird
+   trinity
+   tup
+   tuxedo-control-center
+   userbindmount
+   uwsgi-core
+   vdens
+   virtiofsd
+   vivaldi-bin
+   vpnns
+   vscode
+   wike
+   wpcom
+23 processes have profiles defined.
+22 processes are in enforce mode.
+   /usr/bin/python3.14 (6951) /usr/bin/wsdd
+   /usr/sbin/chronyd (1337) 
+   /usr/sbin/chronyd (1364) 
+   /usr/sbin/cups-browsed (1865) 
+   /usr/sbin/cupsd (1562) 
+   /usr/bin/fusermount3 (3491) fusermount3
+   /usr/sbin/rsyslogd (1352) rsyslogd
+   /snap/firefox/8763/usr/lib/firefox/firefox (7854) snap.firefox.firefox
+   /snap/firefox/8763/usr/lib/firefox/crashhelper (7920) snap.firefox.firefox
+   /snap/firefox/8763/usr/lib/firefox/firefox (8025) snap.firefox.firefox
+   /snap/firefox/8763/usr/lib/firefox/firefox (8028) snap.firefox.firefox
+   /snap/firefox/8763/usr/lib/firefox/firefox (8055) snap.firefox.firefox
+   /snap/firefox/8763/usr/lib/firefox/firefox (8064) snap.firefox.firefox
+   /snap/firefox/8763/usr/lib/firefox/firefox (8250) snap.firefox.firefox
+   /snap/firefox/8763/usr/lib/firefox/firefox (8422) snap.firefox.firefox
+   /snap/firefox/8763/usr/lib/firefox/firefox (9360) snap.firefox.firefox
+   /snap/firefox/8763/usr/lib/firefox/firefox (9587) snap.firefox.firefox
+   /snap/firefox/8763/usr/lib/firefox/firefox (9954) snap.firefox.firefox
+   /snap/firefox/8763/usr/lib/firefox/firefox (17368) snap.firefox.firefox
+   /snap/firefox/8763/usr/lib/firefox/firefox (17374) snap.firefox.firefox
+   /snap/snapd-desktop-integration/391/usr/bin/user-session-helper (4904) snap.snapd-desktop-integration.snapd-desktop-integration
+   /snap/snapd-desktop-integration/391/usr/bin/snapd-desktop-integration (4965) snap.snapd-desktop-integration.snapd-desktop-integration
+0 processes are in complain mode.
+0 processes are in prompt mode.
+0 processes are in kill mode.
+1 processes are unconfined but have a profile defined.
+   /usr/bin/gjs-console (17208) desktop-icons-ng
+0 processes are in mixed mode.
+
+========== PROJECT STRUCTURE ==========
+/home/mahesh/SECURELAB
+/home/mahesh/SECURELAB/bin
+/home/mahesh/SECURELAB/bin/mission01
+/home/mahesh/SECURELAB/bin/mission02
+/home/mahesh/SECURELAB/bin/mission03
+/home/mahesh/SECURELAB/bin/mission04
+/home/mahesh/SECURELAB/bin/mission05
+/home/mahesh/SECURELAB/bin/mission06
+/home/mahesh/SECURELAB/bin/mission07
+/home/mahesh/SECURELAB/bin/mission08
+/home/mahesh/SECURELAB/bin/mission09
+/home/mahesh/SECURELAB/bin/mission10
+/home/mahesh/SECURELAB/bin/mission11
+/home/mahesh/SECURELAB/bin/mission12
+/home/mahesh/SECURELAB/bin/mission13
+/home/mahesh/SECURELAB/bin/mission14
+/home/mahesh/SECURELAB/bin/mission15
+/home/mahesh/SECURELAB/bin/mission16
+/home/mahesh/SECURELAB/bin/mission17
+/home/mahesh/SECURELAB/bin/mission18
+/home/mahesh/SECURELAB/bin/mission19
+/home/mahesh/SECURELAB/bin/mission20
+/home/mahesh/SECURELAB/bin/mission21
+/home/mahesh/SECURELAB/bin/mission22
+/home/mahesh/SECURELAB/evidence
+/home/mahesh/SECURELAB/evidence/mission01
+/home/mahesh/SECURELAB/evidence/mission02
+/home/mahesh/SECURELAB/evidence/mission03
+/home/mahesh/SECURELAB/evidence/mission04
+/home/mahesh/SECURELAB/evidence/mission05
+/home/mahesh/SECURELAB/evidence/mission06
+/home/mahesh/SECURELAB/evidence/mission07
+/home/mahesh/SECURELAB/evidence/mission08
+/home/mahesh/SECURELAB/evidence/mission09
+/home/mahesh/SECURELAB/evidence/mission10
+/home/mahesh/SECURELAB/evidence/mission11
+/home/mahesh/SECURELAB/evidence/mission12
+/home/mahesh/SECURELAB/evidence/mission13
+/home/mahesh/SECURELAB/evidence/mission14
+/home/mahesh/SECURELAB/evidence/mission15
+/home/mahesh/SECURELAB/evidence/mission16
+/home/mahesh/SECURELAB/evidence/mission17
+/home/mahesh/SECURELAB/evidence/mission18
+/home/mahesh/SECURELAB/evidence/mission19
+/home/mahesh/SECURELAB/evidence/mission20
+/home/mahesh/SECURELAB/evidence/mission21
+/home/mahesh/SECURELAB/evidence/mission22
+/home/mahesh/SECURELAB/final_report
+/home/mahesh/SECURELAB/final_report/screenshots
+/home/mahesh/SECURELAB/notes
+/home/mahesh/SECURELAB/src
+/home/mahesh/SECURELAB/src/mission01
+/home/mahesh/SECURELAB/src/mission02
+/home/mahesh/SECURELAB/src/mission03
+/home/mahesh/SECURELAB/src/mission04
+/home/mahesh/SECURELAB/src/mission05
+/home/mahesh/SECURELAB/src/mission06
+/home/mahesh/SECURELAB/src/mission07
+/home/mahesh/SECURELAB/src/mission08
+/home/mahesh/SECURELAB/src/mission09
+/home/mahesh/SECURELAB/src/mission10
+/home/mahesh/SECURELAB/src/mission11
+/home/mahesh/SECURELAB/src/mission12
+/home/mahesh/SECURELAB/src/mission13
+/home/mahesh/SECURELAB/src/mission14
+/home/mahesh/SECURELAB/src/mission15
+/home/mahesh/SECURELAB/src/mission16
+/home/mahesh/SECURELAB/src/mission17
+/home/mahesh/SECURELAB/src/mission18
+/home/mahesh/SECURELAB/src/mission19
+/home/mahesh/SECURELAB/src/mission20
+/home/mahesh/SECURELAB/src/mission21
+/home/mahesh/SECURELAB/src/mission22

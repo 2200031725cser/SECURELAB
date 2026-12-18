@@ -1,0 +1,32 @@
+MISSION 8: THE PERMISSION MAZE
+================================
+
+1. ORIGINAL ACL (BEFORE ADDING BOB)
+# owner: alice
+# group: alice
+user::rw-
+group::---
+other::---
+
+2. UPDATED ACL (AFTER ADDING BOB)
+# owner: alice
+# group: alice
+user::rw-
+user:bob:r--
+group::---
+mask::r--
+other::---
+
+3. FINAL FILE PERMISSIONS
+-rw-r-----+ 1 alice alice
+
+4. ACCESS TESTS
+Bob read: ALLOWED
+Bob write: DENIED
+Alice read: ALLOWED
+Alice write: ALLOWED
+
+5. CONCLUSION
+ACLs provide fine-grained access control by allowing
+specific users to receive permissions without changing
+the file owner or granting access to all other users.

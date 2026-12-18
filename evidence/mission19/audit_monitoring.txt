@@ -1,0 +1,52 @@
+=== AUDIT SERVICE STATUS ===
+● auditd.service - Security Audit Logging Service
+     Loaded: loaded (/usr/lib/systemd/system/auditd.service; enabled; preset: disabled)
+     Active: active (running) since Mon 2026-11-23 01:42:20 EST; 8min ago
+ Invocation: 7e3252af1e0642948c306e4e1a3cfc05
+       Docs: man:auditd(8)
+             https://github.com/linux-audit/audit-documentation
+   Main PID: 21275 (auditd)
+      Tasks: 2 (limit: 2261)
+     Memory: 688K (peak: 2.2M)
+        CPU: 30ms
+     CGroup: /system.slice/auditd.service
+             └─21275 /usr/sbin/auditd
+
+Nov 23 01:42:19 kali systemd[1]: Starting auditd.service - Security Audit Logging Service...
+Nov 23 01:42:20 kali auditd[21275]: No plugins found, not dispatching events
+Nov 23 01:42:20 kali auditd[21275]: Init complete, auditd 4.1.2 listening for events (startup state enable)
+Nov 23 01:42:20 kali systemd[1]: Started auditd.service - Security Audit Logging Service.
+
+=== AUDIT SERVICE ENABLEMENT ===
+enabled
+
+=== AUDIT STATUS ===
+enabled 1
+failure 1
+pid 21275
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+loginuid_immutable 0 unlocked
+
+=== ACTIVE AUDIT RULES ===
+-w /etc/passwd -p wa -k identity_changes
+-w /etc/shadow -p wa -k password_changes
+-w /etc/group -p wa -k group_changes
+-w /etc/sudoers -p wa -k sudo_config
+-w /etc/sudoers.d -p wa -k sudo_config
+-w /etc/ssh/sshd_config -p wa -k ssh_config
+
+=== AUDIT RULES CONFIGURATION FILE ===
+-w /etc/passwd -p wa -k identity_changes
+-w /etc/shadow -p wa -k password_changes
+-w /etc/group -p wa -k group_changes
+-w /etc/sudoers -p wa -k sudo_config
+-w /etc/sudoers.d/ -p wa -k sudo_config
+-w /etc/ssh/sshd_config -p wa -k ssh_config
+
+=== AUDIT LOG FILE ===
+-rw-r----- 1 root adm 52K Nov 23 01:50 /var/log/audit/audit.log

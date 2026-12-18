@@ -1,0 +1,69 @@
+SECURELAB - Mission 12: The Secret File
+=======================================
+
+OBJECTIVE
+Design a directory hierarchy with deliberate access rules
+and verify access using different Linux user accounts.
+
+ENVIRONMENT
+Operating System: Kali Linux
+Users: Alice and Bob
+Group: securelab
+
+DIRECTORY STRUCTURE
+/opt/securelab/
+├── public/
+├── employees/
+└── secrets/
+    └── incident.txt
+
+OWNERSHIP
+Owner: root
+Group: securelab
+
+PERMISSION DESIGN
+/opt/securelab              755
+/opt/securelab/public       755
+/opt/securelab/employees    750
+/opt/securelab/secrets      750
+incident.txt                640
+
+USER CONFIGURATION
+Alice is a member of securelab.
+Bob is not a member of securelab.
+
+ALICE ACCESS TESTS
+Public directory: ALLOWED
+Employees directory: ALLOWED
+Secrets directory: ALLOWED
+Read incident.txt: ALLOWED
+Write incident.txt: DENIED
+
+BOB ACCESS TESTS
+Public directory: ALLOWED
+Employees directory: DENIED
+Secrets directory: DENIED
+Read incident.txt: DENIED
+
+DIRECTORY TRAVERSAL
+Alice: ALLOWED
+Bob: DENIED
+
+SECURITY OBSERVATION
+Directory permissions and file permissions work together
+to restrict access to confidential information.
+
+The securelab group provides controlled access to authorized
+users. Alice can read confidential information but cannot
+modify the incident file. Bob can access only the public
+directory.
+
+SECURITY PRINCIPLE
+Principle of Least Privilege.
+
+CONCLUSION
+Mission 12 demonstrated Linux ownership, group membership,
+directory permissions, file permissions, and access control.
+Unauthorized users were prevented from accessing confidential
+information, while authorized users received only the
+permissions required.

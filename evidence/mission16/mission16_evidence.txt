@@ -1,0 +1,126 @@
+SECURELAB - MISSION 16
+BUILD YOUR FIRST CONTAINER SANDBOX
+==================================
+
+1. DOCKER INSTALLATION
+---------------------
+Docker version: 28.5.2+dfsg4
+Docker CLI: /usr/bin/docker
+Docker daemon: Active and running
+
+Test:
+sudo docker run --rm hello-world
+
+Result:
+Hello from Docker!
+Docker installation verified successfully.
+
+
+2. HOST OPERATING SYSTEM
+-----------------------
+Operating System:
+Kali GNU/Linux Rolling 2026.3
+
+Kernel:
+Linux 7.1.5+kali-amd64
+
+
+3. CONTAINER OPERATING SYSTEM
+-----------------------------
+Container Image:
+Ubuntu 26.04
+
+Container OS:
+Ubuntu 26.04.1 LTS
+Codename: resolute
+
+
+4. KERNEL SHARING EXPERIMENT
+----------------------------
+Host kernel:
+Linux 7.1.5+kali-amd64
+
+Container kernel:
+Linux 7.1.5+kali-amd64
+
+Observation:
+The Ubuntu container shares the Kali host's Linux kernel.
+
+
+5. PID NAMESPACE EXPERIMENT
+--------------------------
+Container process:
+sleep 300
+
+PID inside container:
+1
+
+PID on Kali host:
+26304
+
+Docker inspection:
+Container PID on host: 26304
+
+Observation:
+The process has different PID representations inside
+the container and on the host, demonstrating PID
+namespace isolation.
+
+
+6. RESOURCE ISOLATION - MEMORY
+------------------------------
+Configured memory limit:
+128 MiB
+
+Memory limit in bytes:
+134217728
+
+Verified from:
+/sys/fs/cgroup/memory.max
+
+Result:
+134217728
+
+
+7. RESOURCE ISOLATION - CPU
+---------------------------
+Configured CPU limit:
+0.5 CPU
+
+Docker NanoCPUs:
+500000000
+
+CPU quota:
+50000
+
+CPU period:
+100000
+
+Verified from:
+/sys/fs/cgroup/cpu.max
+
+Result:
+50000 100000
+
+
+8. CGROUP INFORMATION
+--------------------
+Container cgroup:
+0::/
+
+Observation:
+The system uses the unified cgroup v2 hierarchy.
+
+
+9. CONCLUSION
+-------------
+Docker successfully installed and operated on Kali Linux.
+
+The experiments demonstrated:
+- Container execution
+- Separate container userspace
+- Shared host kernel
+- PID namespace isolation
+- CPU resource limiting
+- Memory resource limiting
+- cgroups v2

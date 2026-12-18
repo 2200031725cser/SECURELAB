@@ -1,0 +1,31 @@
+=== LOGIN HISTORY ===
+Username         Port     From                                       Latest 
+kali             tty7     :0                                         Sun Nov 22 23:45:08 -0500 2026
+lightdm          tty7     :0                                         Sun Nov 22 23:45:00 -0500 2026
+
+=== ALICE PASSWORD POLICY ===
+Last password change					: Nov 18, 2026
+Password expires					: Sep 02, 2300
+Password inactive					: never
+Account expires						: never
+Minimum number of days between password change		: 0
+Maximum number of days between password change		: 99999
+Number of days of warning before password expires	: 7
+
+=== BOB PASSWORD POLICY ===
+Last password change					: Nov 18, 2026
+Password expires					: Sep 02, 2300
+Password inactive					: never
+Account expires						: never
+Minimum number of days between password change		: 0
+Maximum number of days between password change		: 99999
+Number of days of warning before password expires	: 7
+
+=== ALICE SUDO PRIVILEGES ===
+User alice is not allowed to run sudo on kali.
+
+=== BOB SUDO PRIVILEGES ===
+User bob is not allowed to run sudo on kali.
+
+=== ROOT ACCOUNTS ===
+root 0 /usr/bin/zsh

@@ -1,0 +1,54 @@
+SECURELAB - Mission 9: Too Much Power
+Linux Capabilities and Least Privilege
+
+QUESTION:
+Can a normal Linux user create a raw ICMP socket without root privileges?
+
+PREDICTION:
+A normal user without CAP_NET_RAW should be denied access to raw sockets.
+Granting CAP_NET_RAW to the executable should allow the operation without
+running the program as root. Removing the capability should deny access again.
+
+EXPERIMENT:
+1. Compiled capability_demo.c.
+2. Executed the program without any capabilities.
+3. Assigned CAP_NET_RAW using setcap cap_net_raw+ep.
+4. Executed the program as the normal Kali user.
+5. Removed CAP_NET_RAW using setcap -r.
+6. Executed the program again.
+
+OBSERVATIONS:
+
+Test 1 - No capability:
+Running as UID: 1000
+Socket creation failed: Operation not permitted
+
+Test 2 - CAP_NET_RAW assigned:
+Running as UID: 1000
+Raw ICMP socket created successfully!
+
+Test 3 - CAP_NET_RAW removed:
+Running as UID: 1000
+Socket creation failed: Operation not permitted
+
+CONCEPT:
+Linux capabilities divide root privileges into smaller privileges.
+CAP_NET_RAW permits operations involving raw and packet sockets.
+Capabilities allow specific privileges to be granted to executables
+without granting complete root privileges.
+
+DEFENSE:
+Apply the principle of least privilege.
+Grant only the capabilities required by an application.
+Avoid running applications as root when a specific capability is sufficient.
+Remove unnecessary capabilities after use.
+
+VERIFICATION:
+The program ran as UID 1000 in all tests.
+The operation succeeded only when CAP_NET_RAW was assigned.
+After removing the capability, raw socket creation failed again.
+
+REFLECTION:
+Linux capabilities provide a more granular privilege system than traditional
+root privileges. They reduce the risk associated with granting excessive
+permissions to applications.

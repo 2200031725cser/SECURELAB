@@ -1,0 +1,43 @@
+===== MISSION 22: ACCOUNT SECURITY AUDIT =====
+
+===== UID 0 ACCOUNTS =====
+root 0 /usr/bin/zsh
+
+===== INTERACTIVE ACCOUNTS =====
+root 0 /usr/bin/zsh
+sync 4 /bin/sync
+postgres 114 /bin/bash
+kali 1000 /usr/bin/zsh
+alice 1001 /bin/bash
+bob 1002 /bin/bash
+
+===== SUDO GROUP =====
+sudo:x:27:kali
+
+===== PASSWORD STATUS =====
+alice P 2026-11-18 0 99999 7 -1
+bob P 2026-11-18 0 99999 7 -1
+postgres L 2026-10-09 -1 -1 -1 -1
+kali P 2026-10-09 0 99999 7 -1
+
+===== LOGIN HISTORY =====
+Username         Port     From                                       Latest 
+kali             tty7     :0                                         Sun Nov 22 23:45:08 -0500 2026
+lightdm          tty7     :0                                         Sun Nov 22 23:45:00 -0500 2026
+
+===== GROUP MEMBERSHIPS =====
+uid=1001(alice) gid=1001(alice) groups=1001(alice),100(users),1003(securelab)
+uid=1002(bob) gid=1002(bob) groups=1002(bob),100(users)
+
+===== SUDO PRIVILEGES =====
+User alice is not allowed to run sudo on kali.
+User bob is not allowed to run sudo on kali.
+
+===== SSH STATUS =====
+○ ssh.service - OpenBSD Secure Shell server
+     Loaded: loaded (/usr/lib/systemd/system/ssh.service; disabled; preset: disabled)
+     Active: inactive (dead)
+       Docs: man:sshd(8)
+             man:sshd_config(5)
+disabled
+Port 22 is not listening

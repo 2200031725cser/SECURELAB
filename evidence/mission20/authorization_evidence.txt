@@ -1,0 +1,12 @@
+=== USER GROUPS ===
+kali adm dialout cdrom floppy sudo audio dip video plugdev users scanner wireshark kaboxer vboxsf bluetooth netdev lpadmin
+
+=== SUDO PRIVILEGES ===
+Matching Defaults entries for kali on kali:
+    secure_path=/usr/sbin\:/usr/bin\:/sbin\:/bin
+
+Runas and Command-specific defaults for kali:
+    Defaults!/usr/sbin/visudo env_keep+="SUDO_EDITOR EDITOR VISUAL"
+
+User kali may run the following commands on kali:
+    (ALL : ALL) ALL

@@ -1,0 +1,40 @@
+MISSION 15: THE SUSPICIOUS APPLICATION
+Application Resource Investigation
+
+APPLICATION
+Name: suspicious_app.py
+PID: 10363
+User: kali
+UID: 1000
+GID: 1000
+
+PROCESS ANALYSIS
+The application runs as a normal user.
+It is not running as root.
+It uses one thread.
+CPU usage was minimal.
+Memory usage was approximately 0.5%.
+
+OPEN FILES
+Standard input: /dev/pts/0
+Standard output: /dev/pts/0
+Standard error: /dev/pts/0
+Application file: /tmp/mission15_test.txt
+
+NETWORK ANALYSIS
+No listening sockets were identified during the investigation.
+No network connections associated with PID 10363 were identified.
+
+LEAST PRIVILEGE ANALYSIS
+The application requires access to the Python interpreter,
+CPU, memory, terminal output, and its test file.
+
+It does not require root privileges or network access.
+Access to unrelated files and sensitive system directories
+could be restricted.
+
+CONCLUSION
+The application runs with limited privileges and uses only
+a small number of resources. Restricting unnecessary
+permissions and network access would reduce its attack
+surface and potential impact if compromised.

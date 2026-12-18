@@ -1,0 +1,66 @@
+SECURELAB - Mission 11: Security Protection Demonstration
+=======================================================
+
+Objective:
+Demonstrate compiler and operating-system security protections
+and compare protected and unprotected executables.
+
+Environment:
+- Operating System: Kali Linux
+- Architecture: x86-64
+- Compiler: GCC 16.2.0
+- Tools: checksec, readelf, file
+
+Source:
+src/mission11/protection_demo.c
+
+Protected executable:
+bin/mission11/protected_demo
+
+Compilation protections:
+- Stack protector: -fstack-protector-strong
+- Position Independent Executable: -fPIE -pie
+- Non-executable stack: -Wl,-z,noexecstack
+
+Protected executable results:
+- Partial RELRO
+- Stack Canary found
+- NX enabled
+- PIE enabled
+- No RPATH
+- No RUNPATH
+
+Unprotected comparison executable:
+bin/mission11/unprotected_demo
+
+Compilation options:
+- -fno-stack-protector
+- -fno-pie
+- -no-pie
+- -Wl,-z,noexecstack
+
+Unprotected executable results:
+- Partial RELRO
+- No stack canary found
+- NX enabled
+- No PIE
+- No RPATH
+- No RUNPATH
+
+Additional verification:
+- Protected executable identified as ELF 64-bit PIE.
+- Unprotected executable identified as ELF 64-bit non-PIE.
+- GNU_STACK permissions verified as RW without execute permission.
+- Stack-canary symbol __stack_chk_fail observed.
+- Kernel ASLR setting: 2 (full randomization).
+- Memory mapping addresses observed to differ across separate executions
+  of /usr/bin/cat.
+
+Execution:
+Both protected_demo and unprotected_demo executed successfully
+and printed the expected output.
+
+Conclusion:
+Compiler-level security protections can be enabled or disabled
+independently. Stack canaries, NX, PIE, and ASLR provide multiple
+layers of protection against memory-related attacks.

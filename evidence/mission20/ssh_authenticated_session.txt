@@ -1,0 +1,6 @@
+=== SSH AUTHENTICATED SESSION ===
+kali
+kali
+/dev/pts/1
+=== SESSION DETAILS ===
+Sun Nov 22 11:35:46 PM EST 2026

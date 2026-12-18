@@ -1,0 +1,142 @@
+Nov 21 09:17:35 kali lightdm[961]: pam_unix(lightdm-greeter:session): session opened for user lightdm(uid=106) by (uid=0)
+Nov 21 09:17:36 kali (systemd)[1004]: pam_unix(systemd-user:session): session opened for user lightdm(uid=106) by lightdm(uid=0)
+Nov 21 09:17:36 kali lightdm[961]: pam_unix(lightdm-greeter:session): session opened for user lightdm(uid=106) by (uid=0)
+Nov 21 09:17:46 kali lightdm[961]: pam_unix(lightdm-greeter:session): session closed for user lightdm
+Nov 21 09:17:46 kali lightdm[961]: pam_unix(lightdm-greeter:session): session closed for user lightdm
+Nov 21 09:17:46 kali lightdm[1234]: pam_unix(lightdm:session): session opened for user kali(uid=1000) by kali(uid=0)
+Nov 21 09:17:46 kali (systemd)[1258]: pam_unix(systemd-user:session): session opened for user kali(uid=1000) by kali(uid=0)
+Nov 21 09:17:57 kali (sd-pam)[1018]: pam_unix(systemd-user:session): session closed for user lightdm
+Nov 21 09:20:58 kali sudo[3792]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 21 09:20:58 kali sudo[3792]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:21:03 kali sudo[3792]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:22:39 kali sudo[4700]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/ss -tulnp
+Nov 21 09:22:39 kali sudo[4700]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:22:39 kali sudo[4700]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:22:47 kali sudo[4776]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/ss -tulnp
+Nov 21 09:22:47 kali sudo[4776]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:22:47 kali sudo[4776]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:23:49 kali sudo[5306]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/nft list ruleset
+Nov 21 09:23:49 kali sudo[5306]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:23:49 kali sudo[5306]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:24:24 kali sudo[5596]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/nft list ruleset
+Nov 21 09:24:24 kali sudo[5596]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:24:24 kali sudo[5596]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:24:28 kali sudo[5635]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/iptables -S
+Nov 21 09:24:28 kali sudo[5635]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:24:28 kali sudo[5635]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:24:33 kali sudo[5681]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ip6tables -S
+Nov 21 09:24:33 kali sudo[5681]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:24:33 kali sudo[5681]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:25:01 kali CRON[5914]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Nov 21 09:25:01 kali CRON[5914]: pam_unix(cron:session): session closed for user root
+Nov 21 09:26:50 kali sudo[6794]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt install ufw
+Nov 21 09:26:50 kali sudo[6794]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:27:04 kali sudo[6794]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:27:10 kali sudo[7328]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw default deny incoming
+Nov 21 09:27:10 kali sudo[7328]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:27:10 kali sudo[7328]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:27:17 kali sudo[7393]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw default allow outgoing
+Nov 21 09:27:17 kali sudo[7393]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:27:17 kali sudo[7393]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:27:23 kali sudo[7452]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw enable
+Nov 21 09:27:23 kali sudo[7452]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:27:23 kali sudo[7452]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:27:32 kali sudo[7684]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw status verbose
+Nov 21 09:27:32 kali sudo[7684]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:27:32 kali sudo[7684]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:28:05 kali sudo[7974]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw status verbose
+Nov 21 09:28:05 kali sudo[7974]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:28:06 kali sudo[7974]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:28:11 kali sudo[8033]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw show raw
+Nov 21 09:28:11 kali sudo[8033]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:28:11 kali sudo[8033]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:28:18 kali sudo[8115]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/ss -tulnp
+Nov 21 09:28:18 kali sudo[8115]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:28:18 kali sudo[8115]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:28:55 kali sudo[8421]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/ss -tulnp
+Nov 21 09:28:55 kali sudo[8421]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:28:55 kali sudo[8421]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:30:01 kali sudo[8979]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/sysctl -w net.ipv4.conf.all.send_redirects=0
+Nov 21 09:30:01 kali sudo[8979]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:30:01 kali sudo[8979]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:30:04 kali sudo[9017]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/sysctl -w net.ipv4.conf.default.send_redirects=0
+Nov 21 09:30:04 kali sudo[9017]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:30:04 kali sudo[9017]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:31:05 kali sudo[9524]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/nano /etc/sysctl.d/99-securelab-hardening.conf
+Nov 21 09:31:05 kali sudo[9524]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:31:15 kali sudo[9524]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:31:35 kali sudo[9766]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/sysctl --system
+Nov 21 09:31:35 kali sudo[9766]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:31:35 kali sudo[9766]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:32:39 kali sudo[10298]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/cp /etc/sysctl.d/99-securelab-hardening.conf /media/sf_SECURELAB/evidence/mission19/
+Nov 21 09:32:39 kali sudo[10298]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:32:39 kali sudo[10298]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:33:22 kali sudo[10670]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/ss -tulnp
+Nov 21 09:33:22 kali sudo[10670]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:33:22 kali sudo[10670]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:34:34 kali sudo[11266]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/ss -tulnp
+Nov 21 09:34:34 kali sudo[11266]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:34:34 kali sudo[11266]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:35:01 kali CRON[11498]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Nov 21 09:35:01 kali CRON[11498]: pam_unix(cron:session): session closed for user root
+Nov 21 09:35:33 kali sudo[11765]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd -S kali
+Nov 21 09:35:33 kali sudo[11765]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:35:33 kali sudo[11765]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:35:36 kali sudo[11803]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd -S alice
+Nov 21 09:35:36 kali sudo[11803]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:35:36 kali sudo[11803]: pam_unix(sudo:session): session closed for user root
+Nov 21 09:35:44 kali sudo[11867]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd -S bob
+Nov 21 09:35:44 kali sudo[11867]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 21 09:35:44 kali sudo[11867]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:09:01 kali CRON[14011]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Nov 22 23:09:01 kali CRON[14011]: pam_unix(cron:session): session closed for user root
+Nov 22 23:09:33 kali sudo[14362]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt install lastlog2
+Nov 22 23:09:33 kali sudo[14362]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:10:17 kali runuser[15564]: pam_unix(runuser:session): session opened for user kali(uid=1000) by kali(uid=0)
+Nov 22 23:10:17 kali runuser[15564]: pam_unix(runuser:session): session closed for user kali
+Nov 22 23:10:18 kali sudo[14362]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:11:43 kali sudo[16546]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chage -l alice
+Nov 22 23:11:43 kali sudo[16546]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:11:43 kali sudo[16546]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:11:48 kali sudo[16649]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chage -l bob
+Nov 22 23:11:48 kali sudo[16649]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:11:48 kali sudo[16649]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:14:31 kali sudo[18222]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd -S kali alice bob
+Nov 22 23:14:31 kali sudo[18222]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:14:31 kali sudo[18222]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:15:01 kali CRON[18628]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Nov 22 23:15:01 kali CRON[18628]: pam_unix(cron:session): session closed for user root
+Nov 22 23:15:10 kali sudo[18713]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chage -l alice
+Nov 22 23:15:10 kali sudo[18713]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:15:10 kali sudo[18713]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:15:15 kali sudo[18760]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chage -l bob
+Nov 22 23:15:15 kali sudo[18760]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:15:15 kali sudo[18760]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:16:05 kali sudo[19320]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd -S kali alice bob
+Nov 22 23:16:05 kali sudo[19320]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:16:05 kali sudo[19320]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:16:11 kali sudo[19374]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd -S kali
+Nov 22 23:16:11 kali sudo[19374]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:16:11 kali sudo[19374]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:16:15 kali sudo[19405]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd -S alice
+Nov 22 23:16:15 kali sudo[19405]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:16:15 kali sudo[19405]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:16:19 kali sudo[19444]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd -S bob
+Nov 22 23:16:19 kali sudo[19444]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:16:19 kali sudo[19444]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:16:24 kali sudo[19491]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/journalctl --verify
+Nov 22 23:16:24 kali sudo[19491]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:16:25 kali sudo[19491]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:16:53 kali sudo[19792]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/journalctl -p warning -b --no-pager
+Nov 22 23:16:53 kali sudo[19792]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:16:53 kali sudo[19792]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:17:00 kali sudo[19847]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/journalctl -b --no-pager
+Nov 22 23:17:00 kali sudo[19847]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:17:00 kali sudo[19847]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:17:01 kali CRON[19862]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Nov 22 23:17:01 kali CRON[19862]: pam_unix(cron:session): session closed for user root
+Nov 22 23:17:27 kali sudo[20138]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/journalctl -p warning -b --no-pager
+Nov 22 23:17:27 kali sudo[20138]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+Nov 22 23:17:27 kali sudo[20138]: pam_unix(sudo:session): session closed for user root
+Nov 22 23:17:32 kali sudo[20177]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/journalctl -b --no-pager
+Nov 22 23:17:32 kali sudo[20177]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)

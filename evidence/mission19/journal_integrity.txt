@@ -1,0 +1,10 @@
+PASS: /var/log/journal/b0ed7c0ca88a4c3694200ec9c6bbfe4e/user-1000@0006609103ca52d1-a19593e44b432f5a.journal~
+PASS: /var/log/journal/b0ed7c0ca88a4c3694200ec9c6bbfe4e/system@000660ca0577c157-dbf876e5d33794aa.journal~
+PASS: /var/log/journal/b0ed7c0ca88a4c3694200ec9c6bbfe4e/system@000660bb1c1dd990-c2d6ce997d0805c0.journal~
+PASS: /var/log/journal/b0ed7c0ca88a4c3694200ec9c6bbfe4e/system.journal
+PASS: /var/log/journal/b0ed7c0ca88a4c3694200ec9c6bbfe4e/system@0006609b34633b21-7dad87bc62ab743f.journal~
+PASS: /var/log/journal/b0ed7c0ca88a4c3694200ec9c6bbfe4e/system@00066090e305a3ff-a2a199026e8b6f6d.journal~
+PASS: /var/log/journal/b0ed7c0ca88a4c3694200ec9c6bbfe4e/system@000660910341004a-5278f585caf18deb.journal~
+PASS: /var/log/journal/b0ed7c0ca88a4c3694200ec9c6bbfe4e/user-1000@00066090e37675d8-a1add2deebbc2f5c.journal~
+PASS: /var/log/journal/b0ed7c0ca88a4c3694200ec9c6bbfe4e/system@4bb5ce401927427fb549cfefdc9e15be-000000000000183f-0006609b34627d8d.journal
+PASS: /var/log/journal/b0ed7c0ca88a4c3694200ec9c6bbfe4e/user-1000.journal

@@ -1,0 +1,35 @@
+MISSION 13: CAN WE TRUST THE FILE?
+===================================
+
+Objective:
+Detect file modification using SHA-256 hashing.
+
+Original file content:
+Approved configuration
+
+Original SHA-256:
+7e8320091ff5b18af4c4b21db8c2bd0bbbadabe170236c86d98c433886d88dfc
+
+Original verification:
+config.txt: OK
+
+Modified file content:
+Approved configuration
+Unexpected change
+
+Modified SHA-256:
+bbd7b221e620b35e51bda162276e595fb24263fb3312b327cae37403ac840016
+
+Verification after modification:
+config.txt: FAILED
+
+Result:
+The SHA-256 hash changed after the file was modified.
+The original checksum no longer matched the modified file.
+This demonstrates that hashing can detect file integrity violations.
+
+Conclusion:
+SHA-256 verifies integrity but does not prove authenticity.
+A hash alone cannot establish who created or approved a file.
+Digital signatures and trusted verification mechanisms are required
+to establish authenticity.

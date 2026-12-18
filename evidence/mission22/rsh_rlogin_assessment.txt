@@ -1,0 +1,26 @@
+RSH/RLOGIN SECURITY ASSESSMENT
+
+Package: rsh-redone-client
+Status: Installed
+
+Executables:
+- /usr/bin/rsh-redone-rsh
+- /usr/bin/rsh-redone-rlogin
+
+Listening ports:
+- Port 513: No listener detected
+- Port 514: No listener detected
+
+Related active services:
+- No active RSH/RLOGIN service identified
+
+Risk:
+Legacy remote-shell client utilities are installed. These protocols lack
+the security protections provided by SSH.
+
+Recommendation:
+Remove the rsh-redone-client package if it is not required for authorized
+legacy compatibility testing.
+
+Assessment:
+Potential unnecessary legacy software. No active listening service detected.

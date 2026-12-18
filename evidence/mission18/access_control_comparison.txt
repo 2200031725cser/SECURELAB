@@ -1,0 +1,108 @@
+SECURELAB - MISSION 18
+COMPARE ACCESS-CONTROL MODELS
+
+============================================================
+1. DISCRETIONARY ACCESS CONTROL (DAC)
+============================================================
+
+Decision basis:
+File owner, ownership, and traditional Unix permissions.
+
+Example:
+chmod 600 secret.txt
+
+Realistic scenario:
+A student restricts a personal project file so only the
+student can read and modify it.
+
+Limitation:
+The owner can accidentally grant excessive permissions.
+
+============================================================
+2. MANDATORY ACCESS CONTROL (MAC)
+============================================================
+
+Decision basis:
+System-enforced security policies.
+
+Example:
+AppArmor profile mission17_test.
+
+Realistic scenario:
+A confined application is prevented from accessing
+sensitive files even when normal permissions might
+otherwise allow access.
+
+Limitation:
+Policies can be complex to configure and maintain.
+
+============================================================
+3. ROLE-BASED ACCESS CONTROL (RBAC)
+============================================================
+
+Decision basis:
+Permissions assigned to roles and roles assigned to users.
+
+Example:
+Database Administrator role has database management
+permissions.
+
+Realistic scenario:
+A university assigns administrators, instructors,
+and students different permissions in its system.
+
+Limitation:
+Poor role design can result in excessive permissions.
+
+============================================================
+4. ACCESS CONTROL LISTS (ACLs)
+============================================================
+
+Decision basis:
+Specific permissions assigned to individual users
+or groups for a resource.
+
+Example:
+setfacl -m u:student2:r secret.txt
+
+Realistic scenario:
+A project owner grants a particular teammate read
+access to a file without changing the permissions
+of the entire group.
+
+Limitation:
+ACLs can become difficult to manage at scale.
+
+============================================================
+5. CAPABILITIES
+============================================================
+
+Decision basis:
+Specific privileges granted to a process.
+
+Example:
+CAP_NET_RAW permits raw network operations.
+
+Realistic scenario:
+A packet-monitoring application receives raw network
+access without requiring unrestricted root privileges.
+
+Limitation:
+Incorrectly granted capabilities may expose
+dangerous privileges.
+
+============================================================
+CONCLUSION
+============================================================
+
+Access-control mechanisms protect system resources
+using different decision models.
+
+DAC uses ownership and permissions.
+MAC uses centrally enforced policies.
+RBAC uses assigned roles.
+ACLs provide fine-grained user/group permissions.
+Capabilities grant specific privileges to processes.
+
+Using multiple mechanisms together provides
+defense in depth.

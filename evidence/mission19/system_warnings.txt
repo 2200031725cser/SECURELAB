@@ -1,0 +1,39 @@
+Nov 21 09:17:31 kali kernel: APIC calibration not consistent with PM-Timer: 104ms instead of 100ms
+Nov 21 09:17:31 kali kernel: mtrr: your CPUs had inconsistent variable MTRR settings
+Nov 21 09:17:31 kali kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Nov 21 09:17:31 kali kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* vmwgfx seems to be running on an unsupported hypervisor.
+Nov 21 09:17:31 kali kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* This configuration is likely broken.
+Nov 21 09:17:31 kali kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* Please switch to a supported graphics device to avoid problems.
+Nov 21 09:17:31 kali systemd-sslh-generator: Configuration directory '/etc/sslh/' does not exist! No units generated.
+Nov 21 09:17:31 kali systemd-journald[277]: File /var/log/journal/b0ed7c0ca88a4c3694200ec9c6bbfe4e/system.journal corrupted or uncleanly shut down, renaming and replacing.
+Nov 21 09:17:33 kali (haveged)[492]: haveged.service: Referenced but unset environment variable evaluates to an empty string: DAEMON_ARGS
+Nov 21 09:17:34 kali kernel: vboxsf: Unknown parameter 'tag'
+Nov 21 09:17:34 kali (dockerd)[800]: docker.service: Referenced but unset environment variable evaluates to an empty string: DOCKER_OPTS
+Nov 21 09:17:35 kali (systemd)[1004]: PAM (systemd-user) /usr/lib/pam.d is not supported on this system; see /usr/share/doc/libpam0g/Debian-PAM-MiniPolicy.gz
+Nov 21 09:17:36 kali wireplumber[1106]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+Nov 21 09:17:36 kali wireplumber[1106]: spa.bluez5: BlueZ system service is not available
+Nov 21 09:17:46 kali lightdm[1234]: gkr-pam: unable to locate daemon control file
+Nov 21 09:17:46 kali (systemd)[1258]: PAM (systemd-user) /usr/lib/pam.d is not supported on this system; see /usr/share/doc/libpam0g/Debian-PAM-MiniPolicy.gz
+Nov 21 09:17:47 kali wireplumber[1288]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+Nov 21 09:17:47 kali wireplumber[1288]: spa.bluez5: BlueZ system service is not available
+Nov 21 09:17:51 kali colord[1838]: failed to get edid data: EDID length is too small
+Nov 21 09:17:53 kali obexd[2156]: Unable to acquire registry: Error calling StartServiceByName for org.gnome.evolution.dataserver.Sources5: Unit evolution-source-registry.service not found.
+Nov 21 09:17:53 kali obexd[2156]: Unable to acquire registry: Error calling StartServiceByName for org.gnome.evolution.dataserver.Sources5: Unit evolution-source-registry.service not found.
+Nov 21 09:27:00 kali systemd-sslh-generator: Configuration directory '/etc/sslh/' does not exist! No units generated.
+Nov 21 09:36:19 kali kernel: [UFW BLOCK] IN=eth0 OUT= MAC= SRC=fd17:625c:f037:0002:5757:305a:af73:02fa DST=ff02:0000:0000:0000:0000:0000:0000:000c LEN=655 TC=0 HOPLIMIT=1 FLOWLBL=324422 PROTO=UDP SPT=38501 DPT=3702 LEN=615 
+Nov 21 09:36:19 kali kernel: [UFW BLOCK] IN=eth0 OUT= MAC= SRC=10.0.2.15 DST=239.255.255.250 LEN=635 TOS=0x00 PREC=0x00 TTL=1 ID=43455 DF PROTO=UDP SPT=35389 DPT=3702 LEN=615 
+Nov 21 09:36:19 kali kernel: [UFW BLOCK] IN=eth0 OUT= MAC= SRC=fe80:0000:0000:0000:dee6:0ac1:b84c:229b DST=ff02:0000:0000:0000:0000:0000:0000:000c LEN=655 TC=0 HOPLIMIT=1 FLOWLBL=432209 PROTO=UDP SPT=58216 DPT=3702 LEN=615 
+Nov 21 09:36:19 kali kernel: [UFW BLOCK] IN=docker0 OUT= MAC= SRC=172.17.0.1 DST=239.255.255.250 LEN=635 TOS=0x00 PREC=0x00 TTL=1 ID=72 DF PROTO=UDP SPT=49225 DPT=3702 LEN=615 
+Nov 21 09:36:19 kali kernel: e1000 0000:00:03.0 eth0: Reset adapter
+Nov 21 09:36:19 kali kernel: [UFW BLOCK] IN=eth0 OUT= MAC= SRC=fd17:625c:f037:0002:5757:305a:af73:02fa DST=ff02:0000:0000:0000:0000:0000:0000:000c LEN=655 TC=0 HOPLIMIT=1 FLOWLBL=542248 PROTO=UDP SPT=42904 DPT=3702 LEN=615 
+Nov 21 09:36:19 kali kernel: [UFW BLOCK] IN=eth0 OUT= MAC= SRC=10.0.2.15 DST=239.255.255.250 LEN=635 TOS=0x00 PREC=0x00 TTL=1 ID=43532 DF PROTO=UDP SPT=36025 DPT=3702 LEN=615 
+Nov 21 09:36:19 kali kernel: [UFW BLOCK] IN=eth0 OUT= MAC= SRC=fe80:0000:0000:0000:dee6:0ac1:b84c:229b DST=ff02:0000:0000:0000:0000:0000:0000:000c LEN=655 TC=0 HOPLIMIT=1 FLOWLBL=196846 PROTO=UDP SPT=41616 DPT=3702 LEN=615 
+Nov 21 09:36:19 kali kernel: [UFW BLOCK] IN=docker0 OUT= MAC= SRC=172.17.0.1 DST=239.255.255.250 LEN=635 TOS=0x00 PREC=0x00 TTL=1 ID=125 DF PROTO=UDP SPT=56611 DPT=3702 LEN=615 
+Nov 22 23:09:54 kali systemd-sslh-generator: Configuration directory '/etc/sslh/' does not exist! No units generated.
+Nov 22 23:09:55 kali systemd-sslh-generator: Configuration directory '/etc/sslh/' does not exist! No units generated.
+Nov 22 23:10:16 kali systemd-sslh-generator: Configuration directory '/etc/sslh/' does not exist! No units generated.
+Nov 22 23:10:16 kali colord[15425]: failed to get edid data: EDID length is too small
+Nov 22 23:10:17 kali kernel: [UFW BLOCK] IN=eth0 OUT= MAC= SRC=fd17:625c:f037:0002:5757:305a:af73:02fa DST=ff02:0000:0000:0000:0000:0000:0000:000c LEN=655 TC=0 HOPLIMIT=1 FLOWLBL=517782 PROTO=UDP SPT=49477 DPT=3702 LEN=615 
+Nov 22 23:10:17 kali kernel: [UFW BLOCK] IN=eth0 OUT= MAC= SRC=10.0.2.15 DST=239.255.255.250 LEN=635 TOS=0x00 PREC=0x00 TTL=1 ID=44773 DF PROTO=UDP SPT=35653 DPT=3702 LEN=615 
+Nov 22 23:10:17 kali kernel: [UFW BLOCK] IN=eth0 OUT= MAC= SRC=fe80:0000:0000:0000:dee6:0ac1:b84c:229b DST=ff02:0000:0000:0000:0000:0000:0000:000c LEN=655 TC=0 HOPLIMIT=1 FLOWLBL=572683 PROTO=UDP SPT=47906 DPT=3702 LEN=615 
+Nov 22 23:10:17 kali kernel: [UFW BLOCK] IN=docker0 OUT= MAC= SRC=172.17.0.1 DST=239.255.255.250 LEN=635 TOS=0x00 PREC=0x00 TTL=1 ID=33202 DF PROTO=UDP SPT=44351 DPT=3702 LEN=615 

@@ -1,0 +1,14 @@
+=== USER ACCOUNT AUDIT ===
+Username: root                 UID: 0      Shell: /usr/bin/zsh
+Username: nobody               UID: 65534  Shell: /usr/sbin/nologin
+Username: kali                 UID: 1000   Shell: /usr/bin/zsh
+Username: alice                UID: 1001   Shell: /bin/bash
+Username: bob                  UID: 1002   Shell: /bin/bash
+
+=== ALICE ACCOUNT ===
+uid=1001(alice) gid=1001(alice) groups=1001(alice),100(users),1003(securelab)
+alice P 2026-11-18 0 99999 7 -1
+
+=== BOB ACCOUNT ===
+uid=1002(bob) gid=1002(bob) groups=1002(bob),100(users)
+bob P 2026-11-18 0 99999 7 -1

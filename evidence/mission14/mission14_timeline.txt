@@ -1,0 +1,36 @@
+MISSION 14: WHAT HAPPENED WHILE I WAS AWAY?
+Linux Log Analysis - Kali Linux
+
+TIMELINE
+
+15:08:46 - apt-daily.service started automatic package download activity.
+15:09:01 - Root cron session started.
+15:09:01 - PHP session cleanup scheduled command executed.
+15:09:24 - phpsessionclean.service completed.
+15:10:28 - apt-daily.service completed.
+15:11:05 - Reboot requested by xfce4-session.
+15:11:05 - System began rebooting.
+15:11:06 - User sessions and system services stopped during shutdown.
+15:11:17 - System startup activity resumed.
+15:11:17 - apt-daily.service completed.
+15:11:17 - Cron service started and processed @reboot jobs.
+15:11:29 - Kali graphical user session opened.
+15:15:02 - Cron executed debian-sa1 system activity collection.
+15:17:01 - Root cron executed /etc/cron.hourly scripts.
+15:25:56 - Kali user executed sudo journalctl.
+15:30:07 - System startup services initialized.
+
+ANALYSIS
+
+Most observed events appear to be normal Linux system maintenance,
+scheduled tasks, user session activity, and reboot/startup activity.
+
+No clear malicious activity was identified in the logs examined.
+
+LIMITATIONS
+
+Logs may be incomplete, deleted, modified, or unavailable.
+Not every command or user action is necessarily recorded.
+Absence of an SSH log entry does not prove that SSH activity never occurred.
+Logs alone may not establish the identity or intent of a person.
+

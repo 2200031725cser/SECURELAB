@@ -1,0 +1,5 @@
+-rw-r--r-- 1 root root   1407 Nov 20 16:03 /etc/group
+-rw-r----- 1 root shadow 1201 Nov 20 16:03 /etc/gshadow
+-rw-r--r-- 1 root root   3348 Nov 18 12:47 /etc/passwd
+-rw-r----- 1 root shadow 1664 Nov 18 12:47 /etc/shadow
+-r--r----- 1 root root   6617 Jun  8 03:32 /etc/sudoers

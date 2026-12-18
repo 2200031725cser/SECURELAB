@@ -1,0 +1,107 @@
+========== MISSION 3: PROCESS DETECTIVE ==========
+Wed Nov 18 07:32:57 PM IST 2026
+
+========== PROCESS DETAILS ==========
+    PID    PPID   UID   GID STAT CMD
+  22958   21184  1000  1000 S    sleep 600
+
+========== INSPECTOR SCRIPT ==========
+#!/usr/bin/env bash
+
+# SECURELAB Mission 3 - Process Detective
+# Usage: ./proc_inspector.sh <PID>
+
+PID="$1"
+
+if [ -z "$PID" ]; then
+    echo "Usage: $0 <PID>"
+    exit 1
+fi
+
+if ! [[ "$PID" =~ ^[0-9]+$ ]]; then
+    echo "Error: PID must be a number."
+    exit 1
+fi
+
+if [ ! -d "/proc/$PID" ]; then
+    echo "Process $PID does not exist."
+    exit 1
+fi
+
+echo "========== PROCESS SECURITY INSPECTOR =========="
+
+echo "PID: $PID"
+
+echo
+echo "Command:"
+tr '\0' ' ' < "/proc/$PID/cmdline"
+echo
+
+echo
+echo "========== PROCESS STATUS =========="
+
+grep -E '^(Name|State|PPid|Uid|Gid|Threads|VmSize|VmRSS):' \
+    "/proc/$PID/status"
+
+echo
+echo "========== SECURITY INFORMATION =========="
+
+grep -E '^(Seccomp|NoNewPrivs|CapEff):' \
+    "/proc/$PID/status"
+
+echo
+echo "========== OPEN FILE DESCRIPTORS =========="
+
+echo "Number of open file descriptors:"
+ls "/proc/$PID/fd" 2>/dev/null | wc -l
+
+echo
+echo "========== INSPECTION COMPLETE =========="
+
+========== INSPECTOR OUTPUT ==========
+========== PROCESS SECURITY INSPECTOR ==========
+PID: 22958
+
+Command:
+sleep 600 
+
+========== PROCESS STATUS ==========
+Name:	sleep
+State:	S (sleeping)
+PPid:	21184
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+VmSize:	   16112 kB
+VmRSS:	    7780 kB
+Threads:	1
+
+========== SECURITY INFORMATION ==========
+CapEff:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+
+========== OPEN FILE DESCRIPTORS ==========
+Number of open file descriptors:
+3
+
+========== INSPECTION COMPLETE ==========
+
+========== PROC STATUS ==========
+Name:	sleep
+State:	S (sleeping)
+Pid:	22958
+PPid:	21184
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+VmSize:	   16112 kB
+VmRSS:	    7780 kB
+Threads:	1
+CapEff:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+
+========== OPEN FILE DESCRIPTORS ==========
+total 0
+lrwx------ 1 mahesh mahesh 64 Nov 18 19:31 0 -> /dev/pts/0
+lrwx------ 1 mahesh mahesh 64 Nov 18 19:31 1 -> /dev/pts/0
+lrwx------ 1 mahesh mahesh 64 Nov 18 19:31 2 -> /dev/pts/0

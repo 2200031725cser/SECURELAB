@@ -1,0 +1,9 @@
+Expected: 2000000
+
+Run 1: 1032138
+Run 2: 1020828
+Run 3: 1023991
+Run 4: 1056581
+Run 5: 986171
+
+Observation: All five runs produced incorrect results.

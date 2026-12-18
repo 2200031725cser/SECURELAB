@@ -1,0 +1,41 @@
+MISSION 7: ALICE VS BOB
+Topic: Discretionary Access Control (DAC)
+
+1. USERS CREATED
+Alice: UID 1001
+Bob: UID 1002
+
+2. FILE CREATED
+File: /tmp/alice_secret.txt
+Owner: alice
+Group: alice
+
+3. BEFORE CHMOD 600
+Permissions: -rw-rw-r--
+Bob's access: ALLOWED
+Output: Alice secret
+
+4. AFTER CHMOD 600
+Permissions: -rw-------
+Bob's access: DENIED
+Output: Permission denied
+
+5. OWNER ACCESS VERIFICATION
+Alice's access after chmod 600: ALLOWED
+Output: Alice secret
+
+6. OBSERVATION
+Initially, Bob could read Alice's file because the others
+permission included read access.
+
+After chmod 600, only the owner (Alice) could read and
+write the file.
+
+7. SECURITY CONCEPT
+This experiment demonstrates Discretionary Access Control
+(DAC), file ownership, Linux permissions, and least privilege.
+
+8. CONCLUSION
+Linux file permissions allow the owner to restrict access
+to sensitive files. Permission mode 600 prevents other
+users from reading or modifying the file.

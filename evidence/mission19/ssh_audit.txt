@@ -1,0 +1,12 @@
+===== SSH CLIENT =====
+/usr/bin/ssh
+===== SSH SERVER PACKAGE =====
+ii  openssh-server                         1:10.4p1-5                               amd64        secure shell (SSH) server, for secure access from remote machines
+===== SSH SERVICE =====
+○ ssh.service - OpenBSD Secure Shell server
+     Loaded: loaded (/usr/lib/systemd/system/ssh.service; disabled; preset: disabled)
+     Active: inactive (dead)
+       Docs: man:sshd(8)
+             man:sshd_config(5)
+===== SSH LISTENING PORT =====
+No SSH listening port

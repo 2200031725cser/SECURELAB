@@ -1,0 +1,8 @@
+=== SSH SERVICE STATUS ===
+inactive
+
+=== PORT 22 STATUS ===
+Port 22 is no longer listening
+
+=== SSH BOOT STATUS ===
+disabled

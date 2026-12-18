@@ -1,0 +1,30 @@
+SECURELAB - Mission 10: The Dangerous Array
+
+Program:
+memory_overflow_demo.c
+
+Buffer:
+16 bytes
+
+Input:
+THIS_INPUT_IS_LONGER_THAN_SIXTEEN
+
+Bytes copied:
+34 bytes
+
+Compilation:
+GCC compilation successful.
+
+Compiler warning:
+memcpy writes 34 bytes into a destination buffer of 16 bytes.
+
+Execution observations:
+1. Program printed that it was copying 34 bytes into a 16-byte buffer.
+2. The copy operation was executed.
+3. "Program reached the end of the copy." was printed.
+4. The program terminated with a segmentation fault.
+
+Conclusion:
+The program performed an out-of-bounds memory write.
+The behavior was undefined, and in this execution the program
+terminated with a segmentation fault.
